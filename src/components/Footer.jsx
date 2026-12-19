@@ -1,4 +1,5 @@
 import './Footer.css'
+import packageJson from '../../package.json'
 
 function Footer() {
   return (
@@ -49,7 +50,7 @@ function Footer() {
         </a>
       </div>
       <p className="footer-credits">
-        © {new Date().getFullYear()} Paulo Eduardo. Desenvolvido com React e Vite.
+        © {new Date().getFullYear()} Paulo Eduardo. Desenvolvido com React e Vite. Versão {packageJson.version}.
       </p>
     </footer>
   )
