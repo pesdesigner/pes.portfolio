@@ -8,9 +8,9 @@ export const projects = [
     link: 'https://github.com/pesdesigner/gamequiz',
   },
   {
-    title: 'super-trunfo-fighter-ii',
+    title: 'super-trunfo-fighter-II',
     description:
-      'Jogo Super Trunfo com personagens de Street Fighter.',
+      'Jogo estilo Super Trunfo com personagens de Street Fighter.',
     stack: 'React, TypeScript, CSS',
     site: 'https://super-trunfo-fighter-ii.vercel.app/',
     link: 'https://github.com/pesdesigner/super-trunfo-fighter-II',
