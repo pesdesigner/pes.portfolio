@@ -18,6 +18,13 @@ Portfolio pessoal desenvolvido com React e Vite para apresentar perfil profissio
 - Alternância entre modo claro e dark mode com persistência em `localStorage`
 - Deploy automatizado para GitHub Pages via GitHub Actions
 
+## Projetos em destaque
+
+- [GameQuiz](https://gamequiz-ten.vercel.app/) — quiz temático com pegada retrô para explorar conhecimentos em jogos. [Repositório](https://github.com/pesdesigner/gamequiz).
+- [Super Trunfo Fighter II](https://super-trunfo-fighter-ii.vercel.app/) — jogo inspirado em Super Trunfo com personagens de Street Fighter. [Repositório](https://github.com/pesdesigner/super-trunfo-fighter-II).
+- [Organizador Financeiro Web](https://organizador-financeiro-web.vercel.app/) — aplicação para organização financeira com interface moderna. [Repositório](https://github.com/pesdesigner/organizador-financeiro-web).
+- [Organizador Financeiro API](https://github.com/pesdesigner/organizador-financeiro-api) — API para organização financeira desenvolvida em Node.js e TypeScript.
+
 ## Como executar localmente
 
 ```bash

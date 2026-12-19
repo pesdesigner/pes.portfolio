@@ -1,0 +1,21 @@
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  align-self: flex-end;
+  margin-top: auto;
+  padding-top: 0.35rem;
+  color: var(--accent-deep);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+.project-link-icon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
