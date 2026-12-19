@@ -4,7 +4,31 @@ export const projects = [
     description:
       'Quiz tematico com pegada retrô para explorar conhecimentos em jogos com interface divertida.',
     stack: 'React, JavaScript',
-    link: 'https://github.com/pesdesigner/retro-game-quiz',
+    site: 'https://gamequiz-ten.vercel.app/',
+    link: 'https://github.com/pesdesigner/gamequiz',
+  },
+  {
+    title: 'super-trunfo-fighter-ii',
+    description:
+      'Jogo Super Trunfo com personagens de Street Fighter.',
+    stack: 'React, TypeScript, CSS',
+    site: 'https://super-trunfo-fighter-ii.vercel.app/',
+    link: 'https://github.com/pesdesigner/super-trunfo-fighter-II',
+  },
+    {
+    title: 'organizador-financeiro-web',
+    description:
+      'Aplicacao para organizacao financeira com interface moderna.',
+    stack: 'React, TypeScript, CSS',
+    site: 'https://organizador-financeiro-web.vercel.app/',
+    link: 'https://github.com/pesdesigner/organizador-financeiro-web',
+  },
+      {
+    title: 'organizador-financeiro-api',
+    description:
+      'Aplicacao para organizacao financeira com interface moderna.',
+    stack: 'Node.js, TypeScript',
+    link: 'https://github.com/pesdesigner/organizador-financeiro-api',
   },
   {
     title: 'nextpodcast',
