@@ -49,9 +49,12 @@ function Footer() {
           </svg>
         </a>
       </div>
-      <p className="footer-credits">
-        © {new Date().getFullYear()} Paulo Eduardo. Desenvolvido com React e Vite. Versão {packageJson.version}.
-      </p>
+      <div className="footer-bottom">
+        <p className="footer-credits">
+          © {new Date().getFullYear()} Paulo Eduardo. Desenvolvido com React e Vite.
+        </p>
+        <p className="footer-version">Versão {packageJson.version}</p>
+      </div>
     </footer>
   )
 }
