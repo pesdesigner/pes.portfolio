@@ -8,6 +8,14 @@ export const projects = [
     link: 'https://github.com/pesdesigner/gamequiz',
   },
   {
+    title: 'ingles-em-pratica',
+    description:
+      'Inglês em Prática: um guia simples para quem está começando a aprender inglês.',
+    stack: 'TypeScript, CSS, Html',
+    site: 'https://pesdesigner.github.io/ingles-em-pratica',
+    link: 'https://github.com/pesdesigner/ingles-em-pratica',
+  },
+  {
     title: 'super-trunfo-fighter-II',
     description:
       'Jogo estilo Super Trunfo com personagens de Street Fighter.',
