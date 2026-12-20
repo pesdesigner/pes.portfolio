@@ -24,6 +24,7 @@ Portfolio pessoal desenvolvido com React e Vite para apresentar perfil profissio
 - [Super Trunfo Fighter II](https://super-trunfo-fighter-ii.vercel.app/) — jogo inspirado em Super Trunfo com personagens de Street Fighter. [Repositório](https://github.com/pesdesigner/super-trunfo-fighter-II).
 - [Organizador Financeiro Web](https://organizador-financeiro-web.vercel.app/) — aplicação para organização financeira com interface moderna. [Repositório](https://github.com/pesdesigner/organizador-financeiro-web).
 - [Organizador Financeiro API](https://github.com/pesdesigner/organizador-financeiro-api) — API para organização financeira desenvolvida em Node.js e TypeScript.
+- [Inglês em Prática](https://pesdesigner.github.io/ingles-em-pratica) — um guia simples para quem está começando a aprender inglês. [Repositório](https://github.com/pesdesigner/ingles-em-pratica).
 
 ## Como executar localmente
 
